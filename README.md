@@ -24,8 +24,8 @@ I made it as a way to challenge myself after V1!
 | Pin headers | 1 | AliExpress | $0.14 | $0.14 | [Link](https://www.aliexpress.com/item/1005006988954136.html) |
 | LiPo battery | 2 | AliExpress | $2.41 | $4.82 | [Link](https://www.aliexpress.com/item/1005012703947199.html) |
 | 50 keycaps | 1 | AliExpress | $7.49 | $7.49 | [Link](https://www.aliexpress.com/item/1005008827240220.html) |
-| 3D printed case | 1 | A friend | $5.00 | $5.00 ||
+| 3D printed case | 1 | A friend | $0 | $0 ||
 | PCB | 1 | JLCPCB | $2.10 | $2.10 | [Link](https://cart.jlcpcb.com/shopcart/cart/) |
 | Diodes | 50 | AliExpress | $1.72 | $1.72 | [Link]([https://cart.jlcpcb.com/shopcart/cart/](https://www.aliexpress.com/item/1005008818185494.html?spm=a2g0o.cart.0.0.37eb38daSEHkS9&mp=1)) |
 | Estimated total shipping | 1 | | | $12.69 | |
-| **Total** | | | | **$58.90** | |
+| **Total** | | | | **$53.90** | |
