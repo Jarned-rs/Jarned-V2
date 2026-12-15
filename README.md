@@ -12,8 +12,8 @@ I made it as a way to challenge myself after V1!
 
 # Photos!
 
-<img width="1451" height="519" alt="Screenshot 2026-12-15 205824" src="https://github.com/user-attachments/assets/1038f1c5-23fc-4355-98c2-b26a62fac133" />
-<img width="963" height="594" alt="Screenshot 2026-12-15 205830" src="https://github.com/user-attachments/assets/0c1327ad-a6e6-4484-9739-31661e9c557b" />
+<img width="884" height="608" alt="Screenshot 2026-12-15 210531" src="https://github.com/user-attachments/assets/7d4b920c-4c29-4006-8d13-a98bcd4a3546" />
+<img width="1168" height="393" alt="Screenshot 2026-12-15 210433" src="https://github.com/user-attachments/assets/2eb9950a-659b-4eee-9bcb-4edf2170b0a0" />
 <img width="1155" height="391" alt="Screenshot 2026-11-08 210635" src="https://github.com/user-attachments/assets/55e21e34-0f23-4010-8006-b5c9f5bd3dc5" />
 <img width="816" height="992" alt="Screenshot 2026-11-08 210648" src="https://github.com/user-attachments/assets/6fc43f58-81ba-49d0-921b-79ae741cec15" />
 
